@@ -1,0 +1,13 @@
+name: PowerShellClassesSeries2
+id: ari:cloud:compass:eddcc978-84fc-448e-904c-0d4d7a6ccae6:component/dcebf165-b94d-4d6f-a806-e63f9a99f66a/3c1c2bd2-bd06-4ffa-973d-8544adf52ce1
+description: Contains code related to the powershell classes series hosted on PowershellDistrict.Com
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links: []
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+customFields: null
